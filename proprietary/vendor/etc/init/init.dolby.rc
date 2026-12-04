@@ -1,0 +1,9 @@
+on early-init
+    # Dolby audio (non-ro props cannot live in build.prop)
+    setprop vendor.audio.dolby.ds2.hardbypass false
+    setprop vendor.audio.dolby.ds2.enabled false
+
+on early-boot
+    # Dolby
+    mkdir /data/vendor/dolby 0770 media media
+    mkdir /data/vendor/multimedia 0775 system system

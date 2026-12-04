@@ -851,6 +851,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.qccsyshal_aidl-service.xml \
     manifest_oplus_charger_aidl.xml \
     manifest_oplusSensor_aidl.xml \
+    vendor.dolby.hardware.dms@2.0-service.xml \
     manifest_touch_aidl.xml \
     KmInstallKeybox \
     adsprpcd \
@@ -1531,3 +1532,39 @@ PRODUCT_PACKAGES += \
     system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so
 
 endif
+
+# Dolby Atmos (DAX3) + Dolby codec2 stack
+PRODUCT_COPY_FILES += \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/c2.dolby.avc.dec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/c2.dolby.avc.dec.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/c2.dolby.avc.sec.dec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/c2.dolby.avc.sec.dec.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/c2.dolby.client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/c2.dolby.client.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/c2.dolby.egl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/c2.dolby.egl.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/c2.dolby.hevc.dec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/c2.dolby.hevc.dec.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/c2.dolby.hevc.enc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/c2.dolby.hevc.enc.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/c2.dolby.hevc.sec.dec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/c2.dolby.hevc.sec.dec.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/c2.dolby.store.so:$(TARGET_COPY_OUT_VENDOR)/lib64/c2.dolby.store.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libcodec2_aidl-dolby.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_aidl-dolby.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libcodec2_hidl_plugin-dolby.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl_plugin-dolby.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libcodec2_soft_dolby.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_soft_dolby.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libcodec2_store_dolby.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_store_dolby.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libdapparamstorage-dolby.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdapparamstorage-dolby.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libdapparamstorage.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdapparamstorage.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libcodec2_hal_common-aidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hal_common-aidl.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libcodec2_hidl_shim.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl_shim.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libcodec2_vndk-aidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vndk-aidl.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libstagefright_foundation-atmos.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_foundation-atmos.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libstagefright_foundation-swiitchoff.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_foundation-swiitchoff.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libdapparamstorage-spatial.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdapparamstorage-spatial.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libdlbdsservice.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdlbdsservice.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libdolbyvision.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdolbyvision.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/libstagefright_foundation-dolby.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_foundation-dolby.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/vendor.dolby.hardware.dms@2.0-atmos.so.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.dolby.hardware.dms@2.0-atmos.so.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/vendor.dolby.hardware.dms@2.0-dolby.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.dolby.hardware.dms@2.0-dolby.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/vendor.dolby.hardware.dms@2.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.dolby.hardware.dms@2.0-impl.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/vendor.dolby.hardware.dms@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.dolby.hardware.dms@2.0.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/lib64/vendor.dolby.hardware.dms@2.0-spatial.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.dolby.hardware.dms@2.0-spatial.so \
+    vendor/oneplus/sm8650-common/proprietary/vendor/bin/hw/vendor.dolby.hardware.dms@2.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.dolby.hardware.dms@2.0-service \
+    vendor/oneplus/sm8650-common/proprietary/vendor/etc/init/init.dolby.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.dolby.rc \
+    vendor/oneplus/sm8650-common/proprietary/vendor/etc/init/vendor.dolby.hardware.dms@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.hardware.dms@2.0-service.rc \
+    vendor/oneplus/sm8650-common/proprietary/vendor/etc/media_codecs_dolby_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_dolby_audio.xml \
+    vendor/oneplus/sm8650-common/proprietary/vendor/persist/display/dolby_vision.cfg:$(TARGET_COPY_OUT_VENDOR)/persist/display/dolby_vision.cfg

@@ -484,4 +484,5 @@
             <Feature name="profile-and-level" value="256-1024" />
         </MediaCodec>
     </Encoders>
+    <Include href="media_codecs_dolby_audio.xml" />
 </MediaCodecs>
