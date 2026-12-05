@@ -504,6 +504,7 @@ PRODUCT_PACKAGES += \
     libnspsuperresolutionserviceextension \
     libnsptransaction \
     liboffscreenpoweroptfeature \
+    liboemcrypto \
     libolc_vnd_vendor \
     libops \
     libos \
