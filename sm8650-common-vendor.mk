@@ -293,6 +293,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/sm8650-common/proprietary/vendor/lib64/MLPD_5.pickle:$(TARGET_COPY_OUT_VENDOR)/lib64/MLPD_5.pickle
 
 PRODUCT_PACKAGES += \
+    audioclient-types-aidl-cpp \
+    libprotobuf-cpp-full-6.33.5 \
     vendor.qti.diaghal-V1-ndk \
     btaudio_offload_if \
     eglSubDriverAndroid \
@@ -669,6 +671,8 @@ PRODUCT_PACKAGES += \
     libdolbyeglcore \
     libdolbyencoderprocessor \
     libdolbyottcameracontrol \
+    libipc-framework \
+    libipcapis \
     liboemcrypto \
     libolc_vnd \
     liboplus_service \
