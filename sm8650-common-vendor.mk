@@ -294,7 +294,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     audioclient-types-aidl-cpp \
-    libprotobuf-cpp-full-6.33.5 \
     vendor.qti.diaghal-V1-ndk \
     btaudio_offload_if \
     eglSubDriverAndroid \
