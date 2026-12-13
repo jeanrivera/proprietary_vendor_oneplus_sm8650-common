@@ -668,12 +668,8 @@ PRODUCT_PACKAGES += \
     vendor.qti.qccvndhal_aidl-V1-ndk \
     libGaiaClient_vnd \
     libcodec2_soft_ac4dec_sp \
-    libcodec2_soft_common \
     libcodec2_soft_ddpdec_sp \
     libcodec2_store_dolby_sp \
-    libdapparamstorage_sp \
-    libdeccfg_sp \
-    libdmshal \
     libdolbydecoderprocessor \
     libdolbyeglcore \
     libdolbyencoderprocessor \
@@ -687,9 +683,6 @@ PRODUCT_PACKAGES += \
     libosensenativeproxy_client \
     libqcodec2_dolbydecoderfilter \
     libqcodec2_dolbyencoderfilter \
-    libsfplugin_ccodec_utils \
-    vendor.dolby.dms-V1-ndk \
-    vendor.dolby_sp.hardware.dmssp@2.0 \
     com.google.android.widevine.nonupdatable \
     TimeService \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
