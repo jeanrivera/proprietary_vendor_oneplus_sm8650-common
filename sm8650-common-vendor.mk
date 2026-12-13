@@ -667,6 +667,8 @@ PRODUCT_PACKAGES += \
     vendor.qti.qccsyshal_aidl-halimpl \
     vendor.qti.qccvndhal_aidl-V1-ndk \
     libGaiaClient_vnd \
+    libcodec2_soft_ac4dec_sp \
+    libcodec2_soft_ddpdec_sp \
     libcodec2_store_dolby_sp \
     libdolbydecoderprocessor \
     libdolbyeglcore \
