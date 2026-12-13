@@ -21411,6 +21411,34 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libSurfaceUtil_jni",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libSurfaceUtil_jni.so",
+            ],
+            shared_libs: [
+                "libbinder",
+                "libgui",
+                "libnativehelper",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libdpmctmgr",
     owner: "oneplus",
     strip: {
@@ -22489,6 +22517,19 @@ android_app_import {
         enabled: false,
     },
     privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "libSurfaceUtil_jni",
+    owner: "oneplus",
+    apk: "proprietary/system_ext/priv-app/ims/lib/arm64/libSurfaceUtil_jni.so",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    relative_install_path: "ims/lib/arm64",
     system_ext_specific: true,
 }
 
@@ -24260,6 +24301,13 @@ install_symlink {
     system_ext_specific: true,
     installed_location: "priv-app/ims/lib/arm64/libimsmedia_jni.so",
     symlink_target: "/system_ext/lib64/libimsmedia_jni.so",
+}
+
+install_symlink {
+    name: "system_ext_lib64_libSurfaceUtil_jni_so",
+    system_ext_specific: true,
+    installed_location: "lib64/libSurfaceUtil_jni.so",
+    symlink_target: "/system_ext/priv-app/ims/lib/arm64/libSurfaceUtil_jni.so",
 }
 
 install_symlink {
