@@ -11484,15 +11484,6 @@ prebuilt_etc_xml {
     device_specific: true,
 }
 
-prebuilt_etc_xml {
-    name: "vendor.dolby.media.c2@1.0-service.xml",
-    owner: "oneplus",
-    src: "proprietary/odm/etc/vintf/manifest/vendor.dolby.media.c2@1.0-service.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    device_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "KmInstallKeybox",
     owner: "oneplus",
@@ -13412,42 +13403,6 @@ cc_prebuilt_binary {
                 "libhardware",
                 "libbinder",
                 "libtinyxml2-v34",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    device_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.dolby_sp.media.c2@1.0-service",
-    owner: "oneplus",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/bin/hw/vendor.dolby_sp.media.c2@1.0-service",
-            ],
-            shared_libs: [
-                "libbase",
-                "liblog",
-                "libcodec2",
-                "libcodec2_vndk",
-                "libutils",
-                "android.hardware.media.c2@1.0",
-                "libcodec2_hidl@1.0",
-                "libavservices_minijail",
-                "libhidlbase",
-                "libbinder",
-                "libcodec2_store_dolby_sp",
                 "libc++",
                 "libc",
                 "libm",
