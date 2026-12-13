@@ -22521,19 +22521,6 @@ android_app_import {
 }
 
 android_app_import {
-    name: "libSurfaceUtil_jni",
-    owner: "oneplus",
-    apk: "proprietary/system_ext/priv-app/ims/lib/arm64/libSurfaceUtil_jni.so",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    privileged: true,
-    relative_install_path: "ims/lib/arm64",
-    system_ext_specific: true,
-}
-
-android_app_import {
     name: "qcrilmsgtunnel",
     owner: "oneplus",
     apk: "proprietary/system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk",
@@ -24301,13 +24288,6 @@ install_symlink {
     system_ext_specific: true,
     installed_location: "priv-app/ims/lib/arm64/libimsmedia_jni.so",
     symlink_target: "/system_ext/lib64/libimsmedia_jni.so",
-}
-
-install_symlink {
-    name: "system_ext_lib64_libSurfaceUtil_jni_so",
-    system_ext_specific: true,
-    installed_location: "lib64/libSurfaceUtil_jni.so",
-    symlink_target: "/system_ext/priv-app/ims/lib/arm64/libSurfaceUtil_jni.so",
 }
 
 install_symlink {

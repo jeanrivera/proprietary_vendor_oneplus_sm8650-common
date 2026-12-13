@@ -1254,7 +1254,6 @@ PRODUCT_PACKAGES += \
     SoterService \
     dpmserviceapp \
     ims \
-    libSurfaceUtil_jni \
     qcrilmsgtunnel \
     uimgbalibrary \
     uimgbamanagerlibrary \
@@ -1350,7 +1349,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so \
-    system_ext_lib64_libSurfaceUtil_jni_so \
     vendor_etc_hal_uuid_map_7_xml \
     vendor_etc_hal_uuid_map_15_xml \
     vendor_etc_hal_uuid_map_23_xml \
